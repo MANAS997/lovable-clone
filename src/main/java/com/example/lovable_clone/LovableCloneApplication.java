@@ -11,4 +11,4 @@ public class LovableCloneApplication {
 	}
 
 }
-//along with version and sdk version etc.removed jpa dependency etc.At last in cmd+, i applied mvn wrapped in buildtools, once changed it to mnv3 again back to mvn wrapper and it worked 
+//along with version and sdk version etc.removed jpa dependency etc.At last in cmd+, i applied mvn wrapped in buildtools, once changed it to mnv3 again back to mvn wrapper and it worked
