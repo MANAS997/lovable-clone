@@ -11,4 +11,5 @@ public class LovableCloneApplication {
 	}
 
 }
-//along with version and sdk version etc.removed jpa dependency etc.At last in cmd+, i applied mvn wrapped in buildtools, once changed it to mnv3 again back to mvn wrapper and it worked
+//along with version and sdk version etc.removed jpa dependency etc.At last in cmd+, i applied mvn wrapped in build tools, once changed it to mnv3 again back to mvn wrapper and it worked
+//since lombok, test-compile part gets added in the pom,so for good compilation we need to add dependency in annotation processor of both compile and test compile

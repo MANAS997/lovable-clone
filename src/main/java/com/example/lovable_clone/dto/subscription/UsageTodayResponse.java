@@ -1,7 +1,7 @@
 package com.example.lovable_clone.dto.subscription;
 
-public record UsageTodayResponse(int tokensUsed,
-                                 int tokensLimit,
-                                 int previewsRunning,
-                                 int previewsLimit)  {
+public record UsageTodayResponse(Integer tokensUsed,
+                                 Integer tokensLimit,
+                                 Integer previewsRunning,
+                                 Integer previewsLimit)  {
 }
