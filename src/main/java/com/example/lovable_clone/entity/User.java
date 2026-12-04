@@ -33,6 +33,9 @@ public class User implements UserDetails{
     String password;
     String name;
 
+    @Column(unique = true)
+    String stripeCustomerId;
+
     String avatarUrl;
     @CreationTimestamp
     Instant createdAt;
