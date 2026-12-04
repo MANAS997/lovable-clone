@@ -15,6 +15,7 @@ import java.util.Optional;
 public interface ProjectMemberRepository extends JpaRepository<ProjectMember, ProjectMemberId> {
 
     List<ProjectMember> findByIdProjectId(Long projectId);
+
     @Query("""
             SELECT pm.projectRole FROM ProjectMember pm
             WHERE pm.id.projectId = :projectId AND pm.id.userId = :userId
@@ -24,7 +25,7 @@ public interface ProjectMemberRepository extends JpaRepository<ProjectMember, Pr
 
     @Query("""
             SELECT COUNT(pm) FROM ProjectMember pm
-            WHERE pm.id.userId = :userId AND pm.role = 'OWNER'
+            WHERE pm.id.userId = :userId AND pm.projectRole = 'OWNER'
             """)
     int countProjectOwnedByUser(@Param("userId") Long userId);
 }

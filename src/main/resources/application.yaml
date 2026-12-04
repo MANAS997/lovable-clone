@@ -2,8 +2,8 @@ spring:
   application:
     name: lovable-clone
   datasource:
-    url: jdbc:postgresql://localhost:9000/testDB
-    username: testUser
+    url: jdbc:postgresql://localhost:9010/pgvector-test
+    username: user
     password: password
     driver-class-name: org.postgresql.Driver
 
