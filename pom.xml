@@ -127,6 +127,11 @@ Click Apply.-->
 			<version>5.5.1</version>
 		</dependency>
 
+		<dependency>
+			<groupId>io.fabric8</groupId>
+			<artifactId>kubernetes-client</artifactId>
+			<version>8.0.0</version>
+		</dependency>
 	</dependencies>
 
 	<dependencyManagement>
