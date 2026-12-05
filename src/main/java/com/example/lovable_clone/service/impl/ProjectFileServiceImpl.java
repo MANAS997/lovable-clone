@@ -1,8 +1,10 @@
 package com.example.lovable_clone.service.impl;
 
 
+import com.example.lovable_clone.dto.chat.StreamResponse;
 import com.example.lovable_clone.dto.project.FileContentResponse;
 import com.example.lovable_clone.dto.project.FileNode;
+import com.example.lovable_clone.dto.project.FileTreeResponse;
 import com.example.lovable_clone.entity.Project;
 import com.example.lovable_clone.entity.ProjectFile;
 import com.example.lovable_clone.error.ResourceNotFoundException;
@@ -40,9 +42,10 @@ public class ProjectFileServiceImpl implements ProjectFileService {
     private static final String BUCKET_NAME = "projects";
 
     @Override
-    public List<FileNode> getFileTree(Long projectId) {
+    public FileTreeResponse getFileTree(Long projectId) {
         List<ProjectFile> projectFileList = projectFileRepository.findByProjectId(projectId);
-        return projectFileMapper.toListOfFileNode(projectFileList);
+        List<FileNode> projectFileNodes = projectFileMapper.toListOfFileNode(projectFileList);
+        return new FileTreeResponse(projectFileNodes);
     }
 
     @Override

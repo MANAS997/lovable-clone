@@ -1,5 +1,7 @@
 package com.example.lovable_clone.dto.chat;
 
+import com.example.lovable_clone.enums.ChatEventType;
+
 public record ChatEventResponse(Long id,
                                 ChatEventType type,
                                 Integer sequenceOrder,

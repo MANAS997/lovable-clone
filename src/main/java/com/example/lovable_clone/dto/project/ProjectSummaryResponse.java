@@ -1,9 +1,12 @@
 package com.example.lovable_clone.dto.project;
 
+import com.example.lovable_clone.enums.ProjectRole;
+
 import java.time.Instant;
 
 public record ProjectSummaryResponse(Long id,
-                                     String ProjectName,
+                                     String name,
                                      Instant createdAt,
-                                     Instant updatedAt) {
+                                     Instant updatedAt,
+                                     ProjectRole role) {
 }
