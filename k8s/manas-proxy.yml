@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: manas-proxy
+  namespace: manas-apps
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: manas-proxy
+  template:
+    metadata:
+      labels:
+        app: manas-proxy
+    spec:
+      containers:
+        - name: proxy
+          image: manas-proxy:latest
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+          env:
+            - name: REDIS_URL
+              # Refers to the service in the same namespace
+              value: "redis://redis-service:6379"
+          ports:
+            - containerPort: 80
+
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: manas-proxy-svc
+  namespace: manas-apps
+spec:
+  type: LoadBalancer
+  ports:
+    - port: 80
+      targetPort: 80
+  selector:
+    app: manas-proxy
+
+#this is the proxy from k8 docs : 3rd type: kube proxy

@@ -3,6 +3,7 @@ package com.example.lovable_clone.controller;
 
 import com.example.lovable_clone.dto.project.FileContentResponse;
 import com.example.lovable_clone.dto.project.FileNode;
+import com.example.lovable_clone.dto.project.FileTreeResponse;
 import com.example.lovable_clone.service.ProjectFileService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

@@ -6,7 +6,7 @@ import com.example.lovable_clone.dto.chat.ChatResponse;
 import com.example.lovable_clone.service.AiGenerationService;
 
 import com.example.lovable_clone.service.ChatService;
-import com.openai.core.http.StreamResponse;
+import com.example.lovable_clone.dto.chat.StreamResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
