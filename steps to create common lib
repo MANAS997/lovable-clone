@@ -2,7 +2,7 @@
 2. remove the main and test directories
 3. copy paste the common and shared code
 4. it may happen that the reqd. imports may not be recognized as we remove, @springbootapplication annotation
-5. all the spring framework dependency are there in reqd.spring boot depedency , take it from there and past it in pom of commonlib, you can remove that respective starter springboot dependency
+5. all the spring framework dependency are there in reqd.springboot-starter depedency , take it from there and paste it in pom of commonlib,
 6. create sharedAutoconfiguration file, so that bean of our library, can be registered in classpath,application context of the service/application where we are using it
 7. create META-INF.spring in resources, add class path  refrence of all the sharedAutoconfiguration files,spring boot autoconfiguration look for these file in this folder
 8. set the version to 1.0.0 or so on in common lib
