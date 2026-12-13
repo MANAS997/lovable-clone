@@ -1,0 +1,14 @@
+1.create account in stirpe
+2. go to developer mode /sandbox mode
+3. create product etc.
+4. check the plan and subscription available
+5. we see many events in stripe docs on creating the susbscription below(on the same page)
+6. we can do through UI by selecting all the webhook events or use stripe cli
+7.  stripe wants to send webhook, but it cannot on localhost so either we can use : 1. ngrok 2. use stripe cli
+8. we use stripe cli
+9. stripe cli is connected to stripe through websocket
+10. login to stripe using cli
+11. then enter: stripe listen--forward-to localhost:8080/webhooks/payment (**the command might change,use docs)
+12. you'll get webhook sec: configure it in application
+**i've pasted my webhook sec directly in the config server .
+** stripe sdk version and stripe version,both should be compatible for serialization of events.
