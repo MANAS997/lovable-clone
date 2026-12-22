@@ -8,4 +8,4 @@
 8. set the version to 1.0.0 or so on in common lib
 8. run the command: cd to commonlib  , 2. ./mvnw clean install
 9. build may fail due to absence of main file.but if the jar file is there in target we can use it in other services
-10. all the dependencies are cached in ~/m2/ ,we can also check it there
+10. all the dependencies are cached in ~/.m2/ ,we can also check it there
