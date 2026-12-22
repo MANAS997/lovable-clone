@@ -2,10 +2,23 @@
 2. remove the main and test directories
 3. copy paste the common and shared code
 4. it may happen that the reqd. imports may not be recognized as we remove, @springbootapplication annotation
-5. all the spring framework dependency are there in reqd.springboot-starter depedency , take it from there and paste it in pom of commonlib,
+5. we remove the spring-boot-starter-parent all the spring framework dependency are there in reqd.springboot-starter depedency , take it from there and paste it in pom of commonlib,
 6. create sharedAutoconfiguration file, so that bean of our library, can be registered in classpath,application context of the service/application where we are using it
 7. create META-INF.spring in resources, add class path  refrence of all the sharedAutoconfiguration files,spring boot autoconfiguration look for these file in this folder.create a file with name:org.springframework.boot.autoconfigure.AutoConfiguration.imports
 8. set the version to 1.0.0 or so on in common lib
 8. run the command: cd to commonlib  , 2. ./mvnw clean install
 9. build may fail due to absence of main file.but if the jar file is there in target we can use it in other services
 10. all the dependencies are cached in ~/.m2/ ,we can also check it there
+
+**normally we remove the springboot-starter-parent , but if it is needed we need to do :
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-maven-plugin</artifactId>
+            <configuration>
+                <skip>true</skip> 
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
