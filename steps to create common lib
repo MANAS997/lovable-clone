@@ -22,3 +22,6 @@
         </plugin>
     </plugins>
 </build>
+
+the path should be: common-lib/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports
+and not :           common-lib/src/main/resources/META-INF.spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports
